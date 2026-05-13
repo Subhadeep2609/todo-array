@@ -1,0 +1,45 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.to-do {
+    
+    padding: 20px;
+    text-align: center;
+}
+
+.input {
+    margin-top: 10px;
+    padding: 10px 50px;
+    border-radius: 10px;
+}
+
+.btn {
+    padding:5px 10px;
+    border-radius:10px;
+    background-color:crimson;
+    color:white;
+    
+}
+.delBtn{
+    padding:5px 10px;
+    border-radius:10px;
+    background-color: blueviolet;
+    color:white;
+}
+
+.container {
+    text-align: center;
+    font-size: 24px;
+    margin-top: 20px;
+}
+
+.container>div {
+    border-radius: 10px;
+    background-color: crimson;
+    color: white;
+    margin-bottom: 10px;
+    padding: 5px 10px;
+}
